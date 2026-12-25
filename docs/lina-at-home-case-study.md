@@ -1,11 +1,12 @@
 # Lina at Home
 
-The case study combines two personal prototypes from 3DPlayground. Jack directed the look, game interactions and playtests. Codex handled implementation, including scripted modelling, animation and test automation. The seating quote is a condensed English translation of Jack’s direction. The site displays recorded experiments and a Blender turntable, with no live game runtime.
+This short solo experiment combines two personal prototypes from 3DPlayground. Most individual tasks kept their first AI-generated result. The chair and pillow examples received several rounds of feedback. The modelling limits describe this particular workflow. Jack directed the look, game interactions and playtests. Codex handled implementation, including scripted modelling, animation and test automation. The seating quote is a condensed English translation of Jack’s direction. The site displays recorded experiments and a Blender turntable, with no live game runtime.
 
 ## Media
 
 All assets come from the project. The library cover uses Pillow-Loaded.jpg. The opening reel combines the blanket, bear, plant and curtain sections of Living.mp4. Mori uses the original MeiMei preview, Wide.png and SoftFurniture.mp4. The 1280 × 800 crop starts at (80, 0) on the 1440 × 900 source, keeping the control prompts outside the frame. The other clips come from LinaUE/Preview and Home/Life. All MP4s are silent H.264 exports for the web.
 
+- The detailed MeiMei study uses Atelier/MeiMei.png, Face.png and Profile.png. The early hand comes from Lina/renders/Hands.png. These are project renders.
 - Cloth uses Lina-Three-Ways with the labels cropped. Groom-Face compares the earlier mesh and strand versions. Hair and Down views come from Life/Views.
 - The three camera stills use 7.5 seconds from Home/Lenses A, B and D. Footwork compares earlier and revised passes.
 - The seat video uses frames 0–323 and 736–1008 of ChairActions. Hand support images and MovingTable are from the earlier support test.
