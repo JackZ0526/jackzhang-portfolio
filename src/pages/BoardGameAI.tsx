@@ -160,6 +160,6 @@ export default function BoardGameAI() {
         <Link className="primary-link" to="/about#contact">Discuss this project <ArrowUpRight size={16} aria-hidden="true" /></Link>
       </ProjectSection>
     </ProjectContent>
-    <ProjectPager prevHref="/paris-tour" nextHref="/harvest-onslaught" />
+    <ProjectPager prevHref="/paris-tour" nextHref="/lina-at-home" />
   </div>
 }

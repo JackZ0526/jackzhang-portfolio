@@ -18,6 +18,7 @@ contributions behind each project.
   and motion, with real application screenshots.
 - Board Game AI: GomokuAI and XiangqiAI, presented as one series with development
   decisions, real browser captures and recorded training charts.
+- [Lina at Home](docs/lina-at-home-case-study.md) explores AI-assisted 3D game development through two apartment prototypes, interactive comparisons and Unreal gameplay captures.
 - A searchable library with Games, Web Apps, and AI & Experiments filters.
 - System, dark and light appearance settings, with a saved preference.
 - A 3D-style featured project, sticky case-study navigation and section headings,

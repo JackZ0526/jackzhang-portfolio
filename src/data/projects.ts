@@ -133,6 +133,22 @@ export const projects: Project[] = [
     status: 'Ongoing experiments',
     altCover: 'Actual GomokuAI browser interface with the board, trained neural model and search controls',
   },
+  {
+    slug: 'lina-at-home',
+    number: '07',
+    kind: 'AI & Experiments',
+    tags: ['3DPlayground', 'Mori', 'MeiMei', 'LinaUE', 'Games', 'Blender', 'Codex', 'Animation', 'Chaos Cloth', 'Groom', 'Interaction Design'],
+    category: 'AI-ASSISTED GAME DEVELOPMENT',
+    title: 'Lina at Home',
+    role: 'Game Design · Art Direction · Playtesting',
+    description: 'An experiment in AI-assisted 3D game development. I directed two apartment prototypes, using playtests and side-by-side captures to refine how a character moves, touches furniture and settles in for a nap.',
+    cover: '/assets/lina-at-home/cover.webp',
+    href: '/lina-at-home',
+    genre: 'Life simulation prototype',
+    engine: 'Unreal Engine 5.9',
+    devTime: 'Personal project',
+    altCover: 'Lina sleeping on an orange pillow in her sunlit living room',
+  },
 ]
 
 export function getProject(slug: string) {
