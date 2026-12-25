@@ -4,7 +4,7 @@ The case study combines two personal prototypes from 3DPlayground. Jack directed
 
 ## Media
 
-All assets come from the project. The library cover uses Pillow-Loaded.jpg. The opening reel combines the blanket, bear, plant and curtain sections of Living.mp4. Mori uses the original MeiMei preview, Wide.png and SoftFurniture.mp4. The other clips come from LinaUE/Preview and Home/Life. All MP4s are silent H.264 exports for the web.
+All assets come from the project. The library cover uses Pillow-Loaded.jpg. The opening reel combines the blanket, bear, plant and curtain sections of Living.mp4. Mori uses the original MeiMei preview, Wide.png and SoftFurniture.mp4. The 1280 × 800 crop starts at (80, 0) on the 1440 × 900 source, keeping the control prompts outside the frame. The other clips come from LinaUE/Preview and Home/Life. All MP4s are silent H.264 exports for the web.
 
 - Cloth uses Lina-Three-Ways with the labels cropped. Groom-Face compares the earlier mesh and strand versions. Hair and Down views come from Life/Views.
 - The three camera stills use 7.5 seconds from Home/Lenses A, B and D. Footwork compares earlier and revised passes.

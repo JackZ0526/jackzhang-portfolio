@@ -193,7 +193,7 @@ export default function LinaAtHome() {
           <figcaption>MeiMei and Mori, my first playable apartment.</figcaption>
         </figure>
         <P>As soon as I put her in a room, the furniture gave the game away. The duvet looked like a board. Adding wrinkles just made it a wrinkled board. So I described the sequence I wanted to see. Lift the edge, slide her legs underneath, pull it to her chest, then let the fabric settle.</P>
-        <Film name="mori" caption="Watch the sofa spring back after MeiMei stands, then follow the edge of the duvet." />
+        <Film name="mori-clean" caption="Watch the sofa spring back after MeiMei stands, then follow the edge of the duvet." />
         <P>Codex built a spring grid for the fabric. The foot of the duvet stays anchored while the top follows MeiMei’s hands. That gave me a way to ask for better results throughout the project. Describe what moves, what stays put and what happens when the character lets go.</P>
       </ProjectSection>
       <ProjectSection id="character" title="Keep the softness">
